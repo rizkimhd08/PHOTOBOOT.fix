@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photobooth</title>
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Molle:ital@1&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- start section -->
+    <section id="screen-start" class="screen active">
+      <div class="container">
+        <h1 class="title">CiiS</h1>
+        <p class="desc">Everibody Say CIIS!</p>
+        <button id="startBtn" class="btn-start">Mulai Foto</button>
+      </div>
+    </section>
+    <!-- CAMERA SECTION -->
+    <section id="screen-camera" class="screen hidden">
+      <div class="camera-container">
+        <div id="countdown" class="countdown"></div>
+
+        <video id="camera" autoplay playsinline></video>
+        <canvas id="canvas" style="display: none"></canvas>
+
+        <div id="flash"></div>
+
+        <div class="controls">
+          <button id="sessionBtn" class="btn-capture">CiiS</button>
+        </div>
+        <p class="note">Pastikan izinkan kamera</p>
+      </div>
+    </section>
+    <!-- review section -->
+
+    <section id="screen-review" class="screen hidden">
+      <h2>Hasil Foto Kamu</h2>
+
+      <div class="filters">
+        <button class="filter-btn" data-filter="none">Normal</button>
+        <button class="filter-btn" data-filter="grayscale(100%)">BW</button>
+        <button class="filter-btn" data-filter="sepia(80%)">Sepia</button>
+        <button class="filter-btn" data-filter="contrast(150%) saturate(140%)">
+          Cartoon
+        </button>
+        <button
+          class="filter-btn"
+          data-filter="brightness(120%) saturate(130%)"
+        >
+          Bright
+        </button>
+      </div>
+
+      <div id="photoList" class="photo-list"></div>
+      <div class="download-controls">
+        <button id="downloadphoto" class="btn-finish">Download</button>
+      </div>
+      <button id="backToStart" class="btn-finish">Selesai</button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
