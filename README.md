@@ -1,0 +1,2 @@
+# PHOTOBOOT.fix
+fix
